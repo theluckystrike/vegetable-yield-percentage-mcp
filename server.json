@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/vegetable-yield-percentage-mcp",
   "title": "Vegetable Yield Percentage MCP",
   "description": "Vegetable and fruit yield percentage, trim waste and how much produce to buy, from USDA refuse data.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/vegetable-yield-percentage-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://ingredientcalculator.com/vegetable-yield-percentage-calculator",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/vegetable-yield-percentage-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
